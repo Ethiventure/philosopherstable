@@ -9959,13 +9959,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 138,
+      "meanWords": 136,
       "meanOverlap": 0.1,
       "meanNovelty": 0.76,
-      "meanStory": 0.02,
+      "meanStory": 0.03,
       "guardRewrites": 0,
       "flags": [
-        "long:marx",
         "long:bogdanov",
         "long:bloch",
         "long:bookchin",
@@ -9982,17 +9981,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-27T18:01:04.684Z",
-        "seat": "marx",
-        "words": 151,
-        "overlap": 0.1,
-        "novelty": 0.75,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-11-27T19:31:05.055Z",
         "seat": "lenin",
@@ -10180,6 +10168,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-28T19:31:04.106Z",
+        "seat": "deleuze",
+        "words": 118,
+        "overlap": 0.13,
+        "novelty": 0.78,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
