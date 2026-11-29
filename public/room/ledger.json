@@ -278,5 +278,10 @@
     "date": "2026-11-28",
     "best": "Genzie says companies skip backups to save on hard drive costs. This specific financial choice causes the actual file loss.",
     "next": "Weil asks what duty the company owes users. The talk must decide if this cost-savings choice creates a legal debt."
+  },
+  {
+    "date": "2026-11-29",
+    "best": "Spinoza, identifying the vendor's unilateral revocation of offline access as a factual power shift that reduces the user's ability to control purchased items.",
+    "next": "Genzie, calculate the exact cost of lost access and file a formal breach of contract claim with the platform."
   }
 ]
