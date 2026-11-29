@@ -10196,10 +10196,10 @@
     "date": "2026-11-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 149,
+      "turns": 20,
+      "meanWords": 144,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.77,
+      "meanNovelty": 0.76,
       "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
@@ -10425,6 +10425,15 @@
           "figure",
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-29T04:31:11.919Z",
+        "seat": "lenin",
+        "words": 50,
+        "overlap": 0.08,
+        "novelty": 0.73,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
