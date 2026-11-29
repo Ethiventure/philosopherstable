@@ -10197,7 +10197,7 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 138,
+      "meanWords": 142,
       "meanOverlap": 0.09,
       "meanNovelty": 0.8,
       "meanStory": 0.09,
@@ -10217,19 +10217,11 @@
         "figure:rose",
         "long:rose",
         "long:fisher",
-        "long:spinoza"
+        "long:spinoza",
+        "long:hegel"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-28T19:31:04.106Z",
-        "seat": "deleuze",
-        "words": 118,
-        "overlap": 0.13,
-        "novelty": 0.78,
-        "story": 0.07,
-        "flags": []
-      },
       {
         "ts": "2026-11-28T19:54:50.426Z",
         "seat": "rose",
@@ -10418,6 +10410,17 @@
         "novelty": 0.72,
         "story": 0.14,
         "flags": []
+      },
+      {
+        "ts": "2026-11-29T19:31:04.248Z",
+        "seat": "hegel",
+        "words": 183,
+        "overlap": 0.09,
+        "novelty": 0.78,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
