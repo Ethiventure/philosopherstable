@@ -10196,10 +10196,10 @@
     "date": "2026-11-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 140,
+      "turns": 20,
+      "meanWords": 142,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.77,
+      "meanNovelty": 0.78,
       "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
@@ -10216,7 +10216,9 @@
         "long:bookchin",
         "long:rose",
         "long:fisher",
-        "long:spinoza"
+        "long:spinoza",
+        "figure:kant",
+        "long:kant"
       ]
     },
     "turns": [
@@ -10416,6 +10418,18 @@
         "novelty": 0.84,
         "story": 0.14,
         "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-11-29T01:12:21.536Z",
+        "seat": "kant",
+        "words": 174,
+        "overlap": 0.08,
+        "novelty": 0.87,
+        "story": 0.21,
+        "flags": [
+          "figure",
           "long"
         ]
       }
