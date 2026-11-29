@@ -10197,13 +10197,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 142,
-      "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
+      "meanWords": 140,
+      "meanOverlap": 0.08,
+      "meanNovelty": 0.81,
       "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
-        "long:fisher",
         "long:spinoza",
         "figure:kant",
         "long:kant",
@@ -10222,17 +10221,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-28T21:00:56.344Z",
-        "seat": "fisher",
-        "words": 142,
-        "overlap": 0.13,
-        "novelty": 0.71,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-11-28T22:31:05.860Z",
         "seat": "genzie",
@@ -10421,6 +10409,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-29T21:00:58.337Z",
+        "seat": "lenin",
+        "words": 98,
+        "overlap": 0.08,
+        "novelty": 0.84,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
