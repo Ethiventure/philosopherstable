@@ -283,5 +283,10 @@
     "date": "2026-11-29",
     "best": "Spinoza, identifying the vendor's unilateral revocation of offline access as a factual power shift that reduces the user's ability to control purchased items.",
     "next": "Genzie, calculate the exact cost of lost access and file a formal breach of contract claim with the platform."
+  },
+  {
+    "date": "2026-11-30",
+    "best": "Bogdanov: first connect the offline verification system to the hard drive before anything else.",
+    "next": "Network engineers: write the code that saves the full book file locally on startup."
   }
 ]
