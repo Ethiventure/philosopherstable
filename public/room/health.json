@@ -10430,8 +10430,8 @@
     "date": "2026-11-30",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 138,
+      "turns": 19,
+      "meanWords": 133,
       "meanOverlap": 0.09,
       "meanNovelty": 0.79,
       "meanStory": 0.12,
@@ -10643,6 +10643,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-30T03:00:57.565Z",
+        "seat": "bookchin",
+        "words": 51,
+        "overlap": 0.08,
+        "novelty": 0.76,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
