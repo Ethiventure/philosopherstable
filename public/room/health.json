@@ -10431,8 +10431,8 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 133,
-      "meanOverlap": 0.09,
+      "meanWords": 135,
+      "meanOverlap": 0.1,
       "meanNovelty": 0.78,
       "meanStory": 0.13,
       "guardRewrites": 0,
@@ -10455,15 +10455,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-29T04:31:11.919Z",
-        "seat": "lenin",
-        "words": 50,
-        "overlap": 0.08,
-        "novelty": 0.73,
-        "story": 0.07,
-        "flags": []
-      },
       {
         "ts": "2026-11-29T06:01:06.817Z",
         "seat": "bogdanov",
@@ -10662,6 +10653,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-30T06:01:01.508Z",
+        "seat": "fisher",
+        "words": 93,
+        "overlap": 0.1,
+        "novelty": 0.69,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
