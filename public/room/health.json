@@ -10430,8 +10430,8 @@
     "date": "2026-11-30",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 131,
+      "turns": 20,
+      "meanWords": 133,
       "meanOverlap": 0.09,
       "meanNovelty": 0.78,
       "meanStory": 0.13,
@@ -10450,7 +10450,8 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:deleuze"
+        "long:deleuze",
+        "long:rose"
       ]
     },
     "turns": [
@@ -10647,6 +10648,17 @@
         "overlap": 0.17,
         "novelty": 0.67,
         "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-11-30T04:31:10.493Z",
+        "seat": "rose",
+        "words": 157,
+        "overlap": 0.1,
+        "novelty": 0.76,
+        "story": 0.14,
         "flags": [
           "long"
         ]
