@@ -10431,8 +10431,8 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 18,
-      "meanWords": 139,
-      "meanOverlap": 0.1,
+      "meanWords": 136,
+      "meanOverlap": 0.11,
       "meanNovelty": 0.77,
       "meanStory": 0.16,
       "guardRewrites": 0,
@@ -10453,15 +10453,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-29T15:00:56.466Z",
-        "seat": "genzie",
-        "words": 117,
-        "overlap": 0.06,
-        "novelty": 0.85,
-        "story": null,
-        "flags": []
-      },
       {
         "ts": "2026-11-29T16:31:05.061Z",
         "seat": "spinoza",
@@ -10639,6 +10630,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-11-30T15:01:08.128Z",
+        "seat": "lenin",
+        "words": 66,
+        "overlap": 0.16,
+        "novelty": 0.88,
+        "story": 0.21,
+        "flags": []
       }
     ]
   }
