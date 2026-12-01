@@ -10636,7 +10636,7 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 17,
-      "meanWords": 132,
+      "meanWords": 131,
       "meanOverlap": 0.1,
       "meanNovelty": 0.8,
       "meanStory": 0.07,
@@ -10652,19 +10652,11 @@
         "figure:weil",
         "long:bookchin",
         "long:rose",
-        "long:fisher"
+        "long:fisher",
+        "figure:genzie"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-11-30T19:31:04.459Z",
-        "seat": "bookchin",
-        "words": 106,
-        "overlap": 0.09,
-        "novelty": 0.84,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-11-30T21:00:57.102Z",
         "seat": "deleuze",
@@ -10828,6 +10820,17 @@
         "story": 0.07,
         "flags": [
           "long"
+        ]
+      },
+      {
+        "ts": "2026-12-01T19:31:07.237Z",
+        "seat": "genzie",
+        "words": 80,
+        "overlap": 0.06,
+        "novelty": 0.86,
+        "story": null,
+        "flags": [
+          "figure"
         ]
       }
     ]
