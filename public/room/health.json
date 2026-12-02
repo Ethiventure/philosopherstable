@@ -10851,11 +10851,11 @@
     "date": "2026-12-02",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 17,
-      "meanWords": 134,
+      "turns": 18,
+      "meanWords": 136,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.79,
-      "meanStory": 0.04,
+      "meanNovelty": 0.78,
+      "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
         "long:fisher",
@@ -10871,7 +10871,8 @@
         "long:genzie",
         "long:spinoza",
         "figure:kant",
-        "long:kant"
+        "long:kant",
+        "long:hegel"
       ]
     },
     "turns": [
@@ -11051,6 +11052,17 @@
         "story": 0.14,
         "flags": [
           "figure",
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-02T18:01:04.524Z",
+        "seat": "hegel",
+        "words": 176,
+        "overlap": 0.16,
+        "novelty": 0.7,
+        "story": 0.14,
+        "flags": [
           "long"
         ]
       }
