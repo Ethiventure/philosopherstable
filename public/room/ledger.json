@@ -298,5 +298,10 @@
     "date": "2026-12-02",
     "best": "Spinoza, identify the specific mechanism Anthropic uses to revoke access to know why.",
     "next": "Genzie, check your technical logs to find the exact cause of the suspension."
+  },
+  {
+    "date": "2026-12-03",
+    "best": "Lenin cuts chatter: run open-weights servers collectively now, shifting control from corporate gate to worker-maintained infrastructure.",
+    "next": "Bogdanov tests sustainability: assign specific people to maintain the server, verifying collective capacity before rent day."
   }
 ]
