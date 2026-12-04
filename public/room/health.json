@@ -11273,10 +11273,10 @@
     "date": "2026-12-04",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 133,
+      "turns": 19,
+      "meanWords": 136,
       "meanOverlap": 0.13,
-      "meanNovelty": 0.75,
+      "meanNovelty": 0.76,
       "meanStory": 0.11,
       "guardRewrites": 1,
       "flags": [
@@ -11290,7 +11290,9 @@
         "long:bogdanov",
         "long:bloch",
         "long:rose",
-        "long:fisher"
+        "long:fisher",
+        "figure:spinoza",
+        "long:spinoza"
       ]
     },
     "turns": [
@@ -11477,6 +11479,18 @@
         "novelty": 0.85,
         "story": null,
         "flags": []
+      },
+      {
+        "ts": "2026-12-04T21:00:56.835Z",
+        "seat": "spinoza",
+        "words": 184,
+        "overlap": 0.08,
+        "novelty": 0.83,
+        "story": 0.14,
+        "flags": [
+          "figure",
+          "long"
+        ]
       }
     ]
   }
