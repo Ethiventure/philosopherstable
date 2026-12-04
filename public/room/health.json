@@ -11273,14 +11273,13 @@
     "date": "2026-12-04",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 147,
-      "meanOverlap": 0.13,
+      "turns": 17,
+      "meanWords": 144,
+      "meanOverlap": 0.14,
       "meanNovelty": 0.75,
       "meanStory": 0.08,
       "guardRewrites": 1,
       "flags": [
-        "long:spinoza",
         "figure:kant",
         "long:kant",
         "long:hegel",
@@ -11298,26 +11297,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-03T07:31:18.011Z",
-        "seat": "genzie",
-        "words": 75,
-        "overlap": 0.06,
-        "novelty": 0.85,
-        "story": null,
-        "flags": []
-      },
-      {
-        "ts": "2026-12-03T09:00:58.802Z",
-        "seat": "spinoza",
-        "words": 181,
-        "overlap": 0.09,
-        "novelty": 0.83,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-03T10:31:19.580Z",
         "seat": "kant",
@@ -11488,6 +11467,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-04T09:01:07.204Z",
+        "seat": "lenin",
+        "words": 64,
+        "overlap": 0.08,
+        "novelty": 0.84,
+        "story": 0,
+        "flags": []
       }
     ]
   }
