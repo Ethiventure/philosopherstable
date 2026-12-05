@@ -11501,9 +11501,9 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 135,
+      "meanWords": 133,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.78,
+      "meanNovelty": 0.77,
       "meanStory": 0.12,
       "guardRewrites": 0,
       "flags": [
@@ -11524,15 +11524,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-04T01:31:04.652Z",
-        "seat": "fisher",
-        "words": 109,
-        "overlap": 0.06,
-        "novelty": 0.79,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-04T03:01:08.563Z",
         "seat": "genzie",
@@ -11720,6 +11711,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-05T01:31:12.355Z",
+        "seat": "lenin",
+        "words": 58,
+        "overlap": 0.1,
+        "novelty": 0.68,
+        "story": 0,
+        "flags": []
       }
     ]
   }
