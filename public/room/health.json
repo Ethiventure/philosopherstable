@@ -11501,13 +11501,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 140,
+      "meanWords": 138,
       "meanOverlap": 0.11,
       "meanNovelty": 0.76,
-      "meanStory": 0.12,
+      "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
-        "long:spinoza",
         "long:kant",
         "long:hegel",
         "long:marx",
@@ -11522,21 +11521,11 @@
         "long:hegel",
         "long:marx",
         "long:bogdanov",
-        "long:bloch"
+        "long:bloch",
+        "long:weil"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-04T04:31:16.674Z",
-        "seat": "spinoza",
-        "words": 174,
-        "overlap": 0.09,
-        "novelty": 0.76,
-        "story": 0.21,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-04T06:01:06.441Z",
         "seat": "kant",
@@ -11732,6 +11721,17 @@
         "overlap": 0.12,
         "novelty": 0.76,
         "story": 0.14,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-05T06:01:05.562Z",
+        "seat": "weil",
+        "words": 126,
+        "overlap": 0.08,
+        "novelty": 0.76,
+        "story": 0.07,
         "flags": [
           "long"
         ]
