@@ -11500,8 +11500,8 @@
     "date": "2026-12-05",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 133,
+      "turns": 19,
+      "meanWords": 131,
       "meanOverlap": 0.11,
       "meanNovelty": 0.76,
       "meanStory": 0.09,
@@ -11711,6 +11711,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-05T09:00:55.359Z",
+        "seat": "deleuze",
+        "words": 93,
+        "overlap": 0.11,
+        "novelty": 0.79,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
