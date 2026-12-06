@@ -11750,8 +11750,8 @@
     "date": "2026-12-06",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 129,
+      "turns": 20,
+      "meanWords": 131,
       "meanOverlap": 0.08,
       "meanNovelty": 0.78,
       "meanStory": 0.07,
@@ -11766,7 +11766,8 @@
         "long:hegel",
         "long:marx",
         "long:bloch",
-        "long:bookchin"
+        "long:bookchin",
+        "long:rose"
       ]
     },
     "turns": [
@@ -11960,6 +11961,17 @@
         "novelty": 0.87,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2026-12-06T19:31:04.668Z",
+        "seat": "rose",
+        "words": 160,
+        "overlap": 0.09,
+        "novelty": 0.79,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
