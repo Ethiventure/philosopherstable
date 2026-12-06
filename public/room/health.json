@@ -11750,11 +11750,11 @@
     "date": "2026-12-06",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 138,
+      "turns": 20,
+      "meanWords": 136,
       "meanOverlap": 0.09,
       "meanNovelty": 0.78,
-      "meanStory": 0.11,
+      "meanStory": 0.1,
       "guardRewrites": 0,
       "flags": [
         "long:kant",
@@ -11970,6 +11970,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-06T15:00:56.138Z",
+        "seat": "weil",
+        "words": 107,
+        "overlap": 0.07,
+        "novelty": 0.77,
+        "story": 0,
+        "flags": []
       }
     ]
   }
