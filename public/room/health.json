@@ -11752,12 +11752,11 @@
     "summary": {
       "turns": 20,
       "meanWords": 136,
-      "meanOverlap": 0.1,
+      "meanOverlap": 0.09,
       "meanNovelty": 0.77,
       "meanStory": 0.12,
       "guardRewrites": 0,
       "flags": [
-        "long:bloch",
         "long:weil",
         "long:bookchin",
         "long:rose",
@@ -11771,21 +11770,11 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:rose"
+        "long:rose",
+        "long:spinoza"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-05T04:31:06.862Z",
-        "seat": "bloch",
-        "words": 180,
-        "overlap": 0.12,
-        "novelty": 0.76,
-        "story": 0.14,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-05T06:01:05.562Z",
         "seat": "weil",
@@ -11982,6 +11971,17 @@
         "novelty": 0.86,
         "story": null,
         "flags": []
+      },
+      {
+        "ts": "2026-12-06T06:00:59.175Z",
+        "seat": "spinoza",
+        "words": 171,
+        "overlap": 0.08,
+        "novelty": 0.79,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
