@@ -11974,7 +11974,6 @@
       "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
-        "long:spinoza",
         "long:kant",
         "long:hegel",
         "long:marx",
@@ -11986,21 +11985,11 @@
         "long:kant",
         "long:hegel",
         "long:marx",
-        "long:bogdanov"
+        "long:bogdanov",
+        "long:bloch"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-06T06:00:59.175Z",
-        "seat": "spinoza",
-        "words": 171,
-        "overlap": 0.08,
-        "novelty": 0.79,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-06T07:31:04.707Z",
         "seat": "kant",
@@ -12183,6 +12172,17 @@
         "overlap": 0.05,
         "novelty": 0.8,
         "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-07T06:01:05.779Z",
+        "seat": "bloch",
+        "words": 176,
+        "overlap": 0.17,
+        "novelty": 0.73,
+        "story": 0,
         "flags": [
           "long"
         ]
