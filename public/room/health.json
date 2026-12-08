@@ -12193,10 +12193,10 @@
     "date": "2026-12-08",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 125,
+      "turns": 19,
+      "meanWords": 126,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
+      "meanNovelty": 0.79,
       "meanStory": 0.08,
       "guardRewrites": 0,
       "flags": [
@@ -12210,7 +12210,8 @@
         "long:hegel",
         "long:marx",
         "long:bogdanov",
-        "long:bloch"
+        "long:bloch",
+        "long:bookchin"
       ]
     },
     "turns": [
@@ -12397,6 +12398,17 @@
         "novelty": 0.75,
         "story": 0.14,
         "flags": []
+      },
+      {
+        "ts": "2026-12-08T19:31:06.778Z",
+        "seat": "bookchin",
+        "words": 145,
+        "overlap": 0.19,
+        "novelty": 0.64,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
