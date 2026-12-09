@@ -12416,11 +12416,11 @@
     "date": "2026-12-09",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 128,
+      "turns": 19,
+      "meanWords": 127,
       "meanOverlap": 0.11,
-      "meanNovelty": 0.73,
-      "meanStory": 0.1,
+      "meanNovelty": 0.74,
+      "meanStory": 0.09,
       "guardRewrites": 0,
       "flags": [
         "long:marx",
@@ -12623,6 +12623,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-09T13:31:04.647Z",
+        "seat": "bookchin",
+        "words": 104,
+        "overlap": 0.1,
+        "novelty": 0.8,
+        "story": 0,
+        "flags": []
       }
     ]
   }
