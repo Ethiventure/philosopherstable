@@ -12416,10 +12416,10 @@
     "date": "2026-12-09",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 122,
+      "turns": 19,
+      "meanWords": 121,
       "meanOverlap": 0.11,
-      "meanNovelty": 0.74,
+      "meanNovelty": 0.72,
       "meanStory": 0.1,
       "guardRewrites": 0,
       "flags": [
@@ -12620,6 +12620,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-09T17:49:21.195Z",
+        "seat": "fisher",
+        "words": 109,
+        "overlap": 0.26,
+        "novelty": 0.51,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
