@@ -12642,11 +12642,10 @@
       "turns": 16,
       "meanWords": 125,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.78,
-      "meanStory": 0.1,
+      "meanNovelty": 0.79,
+      "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
-        "long:hegel",
         "long:marx",
         "long:bogdanov",
         "long:bloch",
@@ -12654,21 +12653,11 @@
         "long:fisher",
         "long:kant",
         "long:hegel",
-        "long:marx"
+        "long:marx",
+        "long:bogdanov"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-09T22:31:04.193Z",
-        "seat": "hegel",
-        "words": 134,
-        "overlap": 0.1,
-        "novelty": 0.73,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-10T00:00:57.938Z",
         "seat": "marx",
@@ -12819,6 +12808,17 @@
         "novelty": 0.87,
         "story": 0.14,
         "flags": []
+      },
+      {
+        "ts": "2026-12-10T22:31:19.250Z",
+        "seat": "bogdanov",
+        "words": 137,
+        "overlap": 0.1,
+        "novelty": 0.81,
+        "story": 0.14,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
