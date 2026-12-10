@@ -12640,7 +12640,7 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 17,
-      "meanWords": 120,
+      "meanWords": 118,
       "meanOverlap": 0.11,
       "meanNovelty": 0.76,
       "meanStory": 0.04,
@@ -12658,15 +12658,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-09T13:31:04.647Z",
-        "seat": "bookchin",
-        "words": 104,
-        "overlap": 0.1,
-        "novelty": 0.8,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-09T15:00:58.260Z",
         "seat": "deleuze",
@@ -12828,6 +12819,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-10T13:31:14.466Z",
+        "seat": "genzie",
+        "words": 71,
+        "overlap": 0.03,
+        "novelty": 0.96,
+        "story": null,
+        "flags": []
       }
     ]
   }
