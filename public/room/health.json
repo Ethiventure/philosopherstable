@@ -12639,11 +12639,11 @@
     "date": "2026-12-10",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 128,
+      "turns": 19,
+      "meanWords": 125,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.77,
-      "meanStory": 0.11,
+      "meanNovelty": 0.78,
+      "meanStory": 0.1,
       "guardRewrites": 0,
       "flags": [
         "long:spinoza",
@@ -12843,6 +12843,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-10T01:31:06.148Z",
+        "seat": "lenin",
+        "words": 73,
+        "overlap": 0.09,
+        "novelty": 0.83,
+        "story": 0,
+        "flags": []
       }
     ]
   }
