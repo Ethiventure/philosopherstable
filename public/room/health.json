@@ -12827,10 +12827,10 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 18,
-      "meanWords": 130,
+      "meanWords": 136,
       "meanOverlap": 0.09,
       "meanNovelty": 0.8,
-      "meanStory": 0.19,
+      "meanStory": 0.18,
       "guardRewrites": 0,
       "flags": [
         "long:rose",
@@ -12844,19 +12844,12 @@
         "long:rose",
         "figure:genzie",
         "long:genzie",
-        "long:spinoza"
+        "long:spinoza",
+        "figure:kant",
+        "long:kant"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-10T09:01:06.287Z",
-        "seat": "deleuze",
-        "words": 82,
-        "overlap": 0.11,
-        "novelty": 0.82,
-        "story": 0.07,
-        "flags": []
-      },
       {
         "ts": "2026-12-10T10:31:10.392Z",
         "seat": "rose",
@@ -13030,6 +13023,18 @@
         "novelty": 0.79,
         "story": 0.07,
         "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-11T10:31:08.982Z",
+        "seat": "kant",
+        "words": 181,
+        "overlap": 0.11,
+        "novelty": 0.77,
+        "story": 0,
+        "flags": [
+          "figure",
           "long"
         ]
       }
