@@ -12826,11 +12826,11 @@
     "date": "2026-12-11",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 137,
+      "turns": 19,
+      "meanWords": 138,
       "meanOverlap": 0.1,
       "meanNovelty": 0.77,
-      "meanStory": 0.1,
+      "meanStory": 0.09,
       "guardRewrites": 0,
       "flags": [
         "long:bogdanov",
@@ -12848,7 +12848,8 @@
         "long:weil",
         "long:bookchin",
         "figure:deleuze",
-        "long:deleuze"
+        "long:deleuze",
+        "long:rose"
       ]
     },
     "turns": [
@@ -13040,6 +13041,17 @@
         "story": 0,
         "flags": [
           "figure",
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-11T22:31:15.810Z",
+        "seat": "rose",
+        "words": 153,
+        "overlap": 0.08,
+        "novelty": 0.72,
+        "story": 0,
+        "flags": [
           "long"
         ]
       }
