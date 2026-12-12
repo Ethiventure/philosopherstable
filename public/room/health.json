@@ -13061,10 +13061,10 @@
     "date": "2026-12-12",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 17,
-      "meanWords": 137,
+      "turns": 18,
+      "meanWords": 136,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.76,
+      "meanNovelty": 0.77,
       "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
@@ -13265,6 +13265,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-12T04:31:04.150Z",
+        "seat": "kant",
+        "words": 111,
+        "overlap": 0.1,
+        "novelty": 0.82,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
