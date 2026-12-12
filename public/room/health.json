@@ -13061,15 +13061,13 @@
     "date": "2026-12-12",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 141,
+      "turns": 18,
+      "meanWords": 138,
       "meanOverlap": 0.09,
       "meanNovelty": 0.77,
-      "meanStory": 0.07,
+      "meanStory": 0.09,
       "guardRewrites": 0,
       "flags": [
-        "long:bogdanov",
-        "long:bloch",
         "long:weil",
         "long:bookchin",
         "figure:deleuze",
@@ -13082,32 +13080,11 @@
         "long:bloch",
         "long:weil",
         "long:bookchin",
-        "long:rose"
+        "long:rose",
+        "long:fisher"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-11T16:31:10.421Z",
-        "seat": "bogdanov",
-        "words": 139,
-        "overlap": 0.07,
-        "novelty": 0.76,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-11T17:59:22.853Z",
-        "seat": "bloch",
-        "words": 180,
-        "overlap": 0.11,
-        "novelty": 0.75,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-11T18:01:08.538Z",
         "seat": "weil",
@@ -13282,6 +13259,17 @@
         "overlap": 0.1,
         "novelty": 0.71,
         "story": 0.14,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-12T18:01:08.360Z",
+        "seat": "fisher",
+        "words": 125,
+        "overlap": 0.12,
+        "novelty": 0.71,
+        "story": 0.21,
         "flags": [
           "long"
         ]
