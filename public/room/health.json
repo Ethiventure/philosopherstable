@@ -13061,10 +13061,10 @@
     "date": "2026-12-12",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 140,
+      "turns": 19,
+      "meanWords": 141,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.78,
+      "meanNovelty": 0.77,
       "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
@@ -13081,7 +13081,8 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "long:rose"
       ]
     },
     "turns": [
@@ -13273,6 +13274,17 @@
         "novelty": 0.82,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2026-12-12T16:31:04.346Z",
+        "seat": "rose",
+        "words": 163,
+        "overlap": 0.1,
+        "novelty": 0.71,
+        "story": 0.14,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
