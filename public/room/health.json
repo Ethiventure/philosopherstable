@@ -13499,7 +13499,6 @@
       "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
-        "long:bloch",
         "long:weil",
         "long:rose",
         "long:fisher",
@@ -13511,21 +13510,12 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "figure:rose",
+        "long:rose"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-13T22:31:07.099Z",
-        "seat": "bloch",
-        "words": 178,
-        "overlap": 0.12,
-        "novelty": 0.72,
-        "story": 0.21,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-14T00:01:04.462Z",
         "seat": "weil",
@@ -13693,6 +13683,18 @@
         "novelty": 0.77,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2026-12-14T22:31:07.735Z",
+        "seat": "rose",
+        "words": 175,
+        "overlap": 0.14,
+        "novelty": 0.7,
+        "story": 0.07,
+        "flags": [
+          "figure",
+          "long"
+        ]
       }
     ]
   }
