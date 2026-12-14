@@ -13492,11 +13492,11 @@
     "date": "2026-12-14",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 134,
+      "turns": 19,
+      "meanWords": 132,
       "meanOverlap": 0.1,
       "meanNovelty": 0.78,
-      "meanStory": 0.08,
+      "meanStory": 0.09,
       "guardRewrites": 0,
       "flags": [
         "long:marx",
@@ -13696,6 +13696,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-14T01:31:04.798Z",
+        "seat": "bookchin",
+        "words": 107,
+        "overlap": 0.09,
+        "novelty": 0.84,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
