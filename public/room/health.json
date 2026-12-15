@@ -13702,10 +13702,10 @@
     "date": "2026-12-15",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 17,
-      "meanWords": 143,
+      "turns": 18,
+      "meanWords": 144,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.78,
+      "meanNovelty": 0.77,
       "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
@@ -13723,7 +13723,8 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "long:deleuze"
       ]
     },
     "turns": [
@@ -13904,6 +13905,17 @@
         "words": 180,
         "overlap": 0.1,
         "novelty": 0.78,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-15T15:00:58.355Z",
+        "seat": "deleuze",
+        "words": 160,
+        "overlap": 0.08,
+        "novelty": 0.76,
         "story": 0.07,
         "flags": [
           "long"
