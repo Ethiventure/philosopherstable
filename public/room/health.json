@@ -13724,7 +13724,6 @@
       "meanStory": 0.03,
       "guardRewrites": 0,
       "flags": [
-        "long:marx",
         "long:bogdanov",
         "long:bloch",
         "long:weil",
@@ -13738,21 +13737,11 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "long:rose"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-16T18:00:59.481Z",
-        "seat": "marx",
-        "words": 160,
-        "overlap": 0.1,
-        "novelty": 0.71,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-16T19:31:51.676Z",
         "seat": "lenin",
@@ -13950,6 +13939,17 @@
         "novelty": 0.87,
         "story": 0.07,
         "flags": []
+      },
+      {
+        "ts": "2026-12-17T18:56:54.965Z",
+        "seat": "rose",
+        "words": 162,
+        "overlap": 0.1,
+        "novelty": 0.74,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
