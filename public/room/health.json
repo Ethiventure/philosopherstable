@@ -13718,13 +13718,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 144,
+      "meanWords": 139,
       "meanOverlap": 0.1,
       "meanNovelty": 0.77,
-      "meanStory": 0.05,
+      "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
-        "long:rose",
         "long:fisher",
         "long:spinoza",
         "figure:kant",
@@ -13745,17 +13744,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-16T10:31:16.977Z",
-        "seat": "rose",
-        "words": 168,
-        "overlap": 0.12,
-        "novelty": 0.76,
-        "story": 0.29,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-16T12:00:56.627Z",
         "seat": "fisher",
@@ -13957,6 +13945,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-17T12:00:56.208Z",
+        "seat": "lenin",
+        "words": 67,
+        "overlap": 0.04,
+        "novelty": 0.89,
+        "story": 0,
+        "flags": []
       }
     ]
   }
