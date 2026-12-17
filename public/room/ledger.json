@@ -368,5 +368,10 @@
     "date": "2026-12-16",
     "best": "Spinoza, explain that the researcher acts to preserve self, not from free will, when company silence kills their incentive.",
     "next": "Genzie, translate Hegel’s abstract entity into a concrete rule that forces company response when a researcher discloses a bug."
+  },
+  {
+    "date": "2026-12-17",
+    "best": "Genzie identifies the immediate technical risk: a remote code execution flaw currently exposes iPhone users to silent attacker commands.",
+    "next": "Bookchin insists we establish a public assembly to govern digital safety, stopping the next exploit from remaining corporate control."
   }
 ]
