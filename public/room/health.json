@@ -13717,11 +13717,11 @@
     "date": "2026-12-17",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
+      "turns": 21,
       "meanWords": 133,
       "meanOverlap": 0.09,
       "meanNovelty": 0.77,
-      "meanStory": 0.03,
+      "meanStory": 0.02,
       "guardRewrites": 0,
       "flags": [
         "long:bogdanov",
@@ -13738,7 +13738,8 @@
         "long:bloch",
         "long:weil",
         "long:bookchin",
-        "long:rose"
+        "long:rose",
+        "long:fisher"
       ]
     },
     "turns": [
@@ -13946,6 +13947,17 @@
         "words": 162,
         "overlap": 0.1,
         "novelty": 0.74,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-17T19:31:05.008Z",
+        "seat": "fisher",
+        "words": 124,
+        "overlap": 0.06,
+        "novelty": 0.8,
         "story": 0,
         "flags": [
           "long"
