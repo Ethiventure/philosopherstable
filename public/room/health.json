@@ -13731,10 +13731,10 @@
     "date": "2026-12-18",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 129,
+      "turns": 21,
+      "meanWords": 126,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
+      "meanNovelty": 0.81,
       "meanStory": 0.03,
       "guardRewrites": 0,
       "flags": [
@@ -13958,6 +13958,15 @@
         "overlap": 0.14,
         "novelty": 0.72,
         "story": 0,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-18T12:30:18.847Z",
+        "seat": "genzie",
+        "words": 76,
+        "overlap": 0.05,
+        "novelty": 0.92,
+        "story": null,
         "flags": []
       }
     ]
