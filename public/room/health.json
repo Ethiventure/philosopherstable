@@ -13731,8 +13731,8 @@
     "date": "2026-12-18",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 135,
+      "turns": 21,
+      "meanWords": 132,
       "meanOverlap": 0.09,
       "meanNovelty": 0.81,
       "meanStory": 0.05,
@@ -13959,6 +13959,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-18T18:47:05.272Z",
+        "seat": "lenin",
+        "words": 64,
+        "overlap": 0.05,
+        "novelty": 0.87,
+        "story": 0,
+        "flags": []
       }
     ]
   }
