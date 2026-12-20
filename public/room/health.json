@@ -13740,11 +13740,11 @@
     "date": "2026-12-20",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 138,
+      "turns": 21,
+      "meanWords": 135,
       "meanOverlap": 0.1,
       "meanNovelty": 0.82,
-      "meanStory": 0.09,
+      "meanStory": 0.08,
       "guardRewrites": 0,
       "flags": [
         "long:spinoza",
@@ -13967,6 +13967,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-20T19:57:03.723Z",
+        "seat": "weil",
+        "words": 79,
+        "overlap": 0.08,
+        "novelty": 0.84,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
