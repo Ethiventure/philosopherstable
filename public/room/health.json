@@ -13740,10 +13740,10 @@
     "date": "2026-12-20",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 128,
+      "turns": 21,
+      "meanWords": 130,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
+      "meanNovelty": 0.81,
       "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
@@ -13758,7 +13758,8 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:spinoza"
+        "long:spinoza",
+        "long:hegel"
       ]
     },
     "turns": [
@@ -13964,6 +13965,17 @@
         "novelty": 0.83,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2026-12-20T14:22:01.465Z",
+        "seat": "hegel",
+        "words": 175,
+        "overlap": 0.08,
+        "novelty": 0.85,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
