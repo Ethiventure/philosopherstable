@@ -13740,11 +13740,11 @@
     "date": "2026-12-20",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 21,
-      "meanWords": 129,
+      "turns": 22,
+      "meanWords": 127,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
-      "meanStory": 0.09,
+      "meanNovelty": 0.81,
+      "meanStory": 0.08,
       "guardRewrites": 0,
       "flags": [
         "long:rose",
@@ -13976,6 +13976,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-20T16:31:03.986Z",
+        "seat": "lenin",
+        "words": 91,
+        "overlap": 0.04,
+        "novelty": 0.91,
+        "story": 0,
+        "flags": []
       }
     ]
   }
