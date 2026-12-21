@@ -13742,10 +13742,10 @@
     "date": "2026-12-21",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 123,
+      "turns": 21,
+      "meanWords": 124,
       "meanOverlap": 0.1,
-      "meanNovelty": 0.79,
+      "meanNovelty": 0.8,
       "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
@@ -13757,7 +13757,8 @@
         "long:rose",
         "long:fisher",
         "long:spinoza",
-        "long:kant"
+        "long:kant",
+        "long:hegel"
       ]
     },
     "turns": [
@@ -13954,6 +13955,17 @@
         "words": 164,
         "overlap": 0.08,
         "novelty": 0.83,
+        "story": 0.14,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-21T05:18:47.147Z",
+        "seat": "hegel",
+        "words": 157,
+        "overlap": 0.06,
+        "novelty": 0.81,
         "story": 0.14,
         "flags": [
           "long"
