@@ -13742,15 +13742,13 @@
     "date": "2026-12-21",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 21,
-      "meanWords": 124,
+      "turns": 20,
+      "meanWords": 123,
       "meanOverlap": 0.1,
       "meanNovelty": 0.79,
-      "meanStory": 0.06,
+      "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
-        "long:bloch",
-        "long:weil",
         "long:spinoza",
         "long:hegel",
         "long:marx",
@@ -13758,32 +13756,11 @@
         "long:bloch",
         "long:rose",
         "long:fisher",
-        "long:spinoza"
+        "long:spinoza",
+        "long:kant"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-20T03:00:55.489Z",
-        "seat": "bloch",
-        "words": 128,
-        "overlap": 0.18,
-        "novelty": 0.77,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-20T04:31:04.010Z",
-        "seat": "weil",
-        "words": 180,
-        "overlap": 0.1,
-        "novelty": 0.73,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-20T06:01:01.472Z",
         "seat": "bookchin",
@@ -13967,6 +13944,17 @@
         "overlap": 0.11,
         "novelty": 0.83,
         "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-21T04:31:04.310Z",
+        "seat": "kant",
+        "words": 164,
+        "overlap": 0.08,
+        "novelty": 0.83,
+        "story": 0.14,
         "flags": [
           "long"
         ]
