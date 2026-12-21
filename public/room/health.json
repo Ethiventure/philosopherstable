@@ -13743,13 +13743,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 134,
+      "meanWords": 128,
       "meanOverlap": 0.11,
-      "meanNovelty": 0.78,
+      "meanNovelty": 0.77,
       "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
-        "long:hegel",
         "long:marx",
         "long:bogdanov",
         "long:bloch",
@@ -13766,17 +13765,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-20T14:22:01.465Z",
-        "seat": "hegel",
-        "words": 175,
-        "overlap": 0.08,
-        "novelty": 0.85,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-20T15:10:17.371Z",
         "seat": "marx",
@@ -13973,6 +13961,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-21T14:55:39.697Z",
+        "seat": "deleuze",
+        "words": 58,
+        "overlap": 0.06,
+        "novelty": 0.82,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
