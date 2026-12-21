@@ -13743,9 +13743,9 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 126,
-      "meanOverlap": 0.1,
-      "meanNovelty": 0.79,
+      "meanWords": 132,
+      "meanOverlap": 0.09,
+      "meanNovelty": 0.8,
       "meanStory": 0.12,
       "guardRewrites": 0,
       "flags": [
@@ -13760,19 +13760,11 @@
         "long:weil",
         "long:bookchin",
         "long:fisher",
-        "long:kant"
+        "long:kant",
+        "long:hegel"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-20T22:31:03.506Z",
-        "seat": "deleuze",
-        "words": 65,
-        "overlap": 0.14,
-        "novelty": 0.53,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-20T23:23:16.707Z",
         "seat": "rose",
@@ -13954,6 +13946,17 @@
         "words": 124,
         "overlap": 0.1,
         "novelty": 0.83,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-21T22:31:14.588Z",
+        "seat": "hegel",
+        "words": 180,
+        "overlap": 0.09,
+        "novelty": 0.81,
         "story": 0.07,
         "flags": [
           "long"
