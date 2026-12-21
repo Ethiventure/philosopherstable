@@ -13742,11 +13742,11 @@
     "date": "2026-12-21",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 21,
-      "meanWords": 128,
+      "turns": 20,
+      "meanWords": 134,
       "meanOverlap": 0.1,
       "meanNovelty": 0.79,
-      "meanStory": 0.1,
+      "meanStory": 0.11,
       "guardRewrites": 0,
       "flags": [
         "long:spinoza",
@@ -13760,28 +13760,11 @@
         "long:kant",
         "long:hegel",
         "long:marx",
-        "long:bogdanov"
+        "long:bogdanov",
+        "long:bloch"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-20T09:00:57.013Z",
-        "seat": "fisher",
-        "words": 109,
-        "overlap": 0.13,
-        "novelty": 0.83,
-        "story": 0,
-        "flags": []
-      },
-      {
-        "ts": "2026-12-20T10:31:07.144Z",
-        "seat": "genzie",
-        "words": 64,
-        "overlap": 0.04,
-        "novelty": 0.9,
-        "story": null,
-        "flags": []
-      },
       {
         "ts": "2026-12-20T12:00:54.950Z",
         "seat": "spinoza",
@@ -13973,6 +13956,17 @@
         "overlap": 0.12,
         "novelty": 0.78,
         "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-21T10:31:08.470Z",
+        "seat": "bloch",
+        "words": 161,
+        "overlap": 0.12,
+        "novelty": 0.87,
+        "story": 0.14,
         "flags": [
           "long"
         ]
