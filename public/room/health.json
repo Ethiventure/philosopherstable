@@ -13749,7 +13749,6 @@
       "meanStory": 0.06,
       "guardRewrites": 0,
       "flags": [
-        "long:bogdanov",
         "long:bloch",
         "long:weil",
         "long:spinoza",
@@ -13758,21 +13757,11 @@
         "long:bogdanov",
         "long:bloch",
         "long:rose",
-        "long:fisher"
+        "long:fisher",
+        "long:spinoza"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-20T01:31:07.362Z",
-        "seat": "bogdanov",
-        "words": 173,
-        "overlap": 0.04,
-        "novelty": 0.88,
-        "story": 0.14,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-20T03:00:55.489Z",
         "seat": "bloch",
@@ -13970,6 +13959,17 @@
         "novelty": 0.94,
         "story": null,
         "flags": []
+      },
+      {
+        "ts": "2026-12-21T03:00:55.144Z",
+        "seat": "spinoza",
+        "words": 168,
+        "overlap": 0.11,
+        "novelty": 0.83,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
