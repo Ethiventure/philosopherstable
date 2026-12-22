@@ -13726,11 +13726,11 @@
     "date": "2026-12-22",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
+      "turns": 21,
       "meanWords": 139,
       "meanOverlap": 0.1,
       "meanNovelty": 0.77,
-      "meanStory": 0.19,
+      "meanStory": 0.18,
       "guardRewrites": 0,
       "flags": [
         "long:hegel",
@@ -13746,7 +13746,9 @@
         "long:marx",
         "long:bogdanov",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "figure:deleuze",
+        "long:deleuze"
       ]
     },
     "turns": [
@@ -13955,6 +13957,18 @@
         "novelty": 0.73,
         "story": 0.14,
         "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-22T22:31:06.561Z",
+        "seat": "deleuze",
+        "words": 150,
+        "overlap": 0.05,
+        "novelty": 0.88,
+        "story": 0.14,
+        "flags": [
+          "figure",
           "long"
         ]
       }
