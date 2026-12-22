@@ -13733,7 +13733,6 @@
       "meanStory": 0.16,
       "guardRewrites": 0,
       "flags": [
-        "long:weil",
         "long:bookchin",
         "long:fisher",
         "long:kant",
@@ -13744,21 +13743,11 @@
         "long:deleuze",
         "long:rose",
         "long:fisher",
-        "long:spinoza"
+        "long:spinoza",
+        "long:kant"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-21T12:01:02.346Z",
-        "seat": "weil",
-        "words": 141,
-        "overlap": 0.1,
-        "novelty": 0.75,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-21T13:31:15.001Z",
         "seat": "bookchin",
@@ -13948,6 +13937,17 @@
         "overlap": 0.09,
         "novelty": 0.85,
         "story": 0.57,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-22T13:31:12.771Z",
+        "seat": "kant",
+        "words": 128,
+        "overlap": 0.04,
+        "novelty": 0.83,
+        "story": 0.07,
         "flags": [
           "long"
         ]
