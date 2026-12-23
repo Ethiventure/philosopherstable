@@ -13706,11 +13706,11 @@
     "date": "2026-12-23",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 148,
+      "turns": 21,
+      "meanWords": 145,
       "meanOverlap": 0.09,
       "meanNovelty": 0.77,
-      "meanStory": 0.13,
+      "meanStory": 0.12,
       "guardRewrites": 0,
       "flags": [
         "long:hegel",
@@ -13943,6 +13943,15 @@
         "overlap": 0.06,
         "novelty": 0.8,
         "story": 0,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T15:00:57.811Z",
+        "seat": "deleuze",
+        "words": 70,
+        "overlap": 0.05,
+        "novelty": 0.85,
+        "story": 0.07,
         "flags": []
       }
     ]
