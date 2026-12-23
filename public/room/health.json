@@ -13706,15 +13706,13 @@
     "date": "2026-12-23",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 148,
-      "meanOverlap": 0.09,
+      "turns": 19,
+      "meanWords": 149,
+      "meanOverlap": 0.08,
       "meanNovelty": 0.79,
-      "meanStory": 0.15,
+      "meanStory": 0.17,
       "guardRewrites": 0,
       "flags": [
-        "long:deleuze",
-        "long:rose",
         "long:fisher",
         "long:spinoza",
         "long:kant",
@@ -13729,32 +13727,11 @@
         "long:fisher",
         "long:spinoza",
         "long:kant",
-        "long:hegel"
+        "long:hegel",
+        "long:marx"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-22T06:33:19.103Z",
-        "seat": "deleuze",
-        "words": 131,
-        "overlap": 0.07,
-        "novelty": 0.79,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-22T07:31:04.545Z",
-        "seat": "rose",
-        "words": 167,
-        "overlap": 0.18,
-        "novelty": 0.7,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-22T09:00:57.796Z",
         "seat": "fisher",
@@ -13941,6 +13918,17 @@
         "words": 187,
         "overlap": 0.12,
         "novelty": 0.72,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T07:31:07.713Z",
+        "seat": "marx",
+        "words": 166,
+        "overlap": 0.1,
+        "novelty": 0.78,
         "story": 0.21,
         "flags": [
           "long"
