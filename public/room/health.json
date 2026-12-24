@@ -1,260 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "model": "qwen/qwen3.8-27b",
-    "summary": {
-      "turns": 21,
-      "meanWords": 128,
-      "meanOverlap": 0.1,
-      "meanNovelty": 0.77,
-      "meanStory": 0.05,
-      "guardRewrites": 0,
-      "flags": [
-        "long:marx",
-        "long:bogdanov",
-        "long:bloch",
-        "thin:deleuze",
-        "long:rose",
-        "long:fisher",
-        "long:spinoza",
-        "long:kant",
-        "figure:hegel",
-        "long:hegel",
-        "long:marx",
-        "thin:lenin",
-        "long:bogdanov",
-        "long:bloch",
-        "figure:weil",
-        "long:bookchin",
-        "long:rose"
-      ]
-    },
-    "turns": [
-      {
-        "ts": "2026-10-25T00:00:56.796Z",
-        "seat": "marx",
-        "words": 199,
-        "overlap": 0.27,
-        "novelty": 0.53,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T01:31:04.728Z",
-        "seat": "lenin",
-        "words": 105,
-        "overlap": 0.12,
-        "novelty": 0.79,
-        "story": 0,
-        "flags": []
-      },
-      {
-        "ts": "2026-10-25T03:00:55.773Z",
-        "seat": "bogdanov",
-        "words": 195,
-        "overlap": 0.12,
-        "novelty": 0.74,
-        "story": 0.14,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T04:30:12.273Z",
-        "seat": "bloch",
-        "words": 141,
-        "overlap": 0.16,
-        "novelty": 0.76,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T04:31:05.327Z",
-        "seat": "weil",
-        "words": 95,
-        "overlap": 0.09,
-        "novelty": 0.66,
-        "story": 0.07,
-        "flags": []
-      },
-      {
-        "ts": "2026-10-25T06:00:56.426Z",
-        "seat": "bookchin",
-        "words": 116,
-        "overlap": 0.15,
-        "novelty": 0.68,
-        "story": 0,
-        "flags": []
-      },
-      {
-        "ts": "2026-10-25T07:31:04.928Z",
-        "seat": "deleuze",
-        "words": 7,
-        "overlap": 0.01,
-        "novelty": 0.83,
-        "story": 0,
-        "flags": [
-          "thin"
-        ]
-      },
-      {
-        "ts": "2026-10-25T09:00:56.964Z",
-        "seat": "rose",
-        "words": 172,
-        "overlap": 0.12,
-        "novelty": 0.75,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T10:31:05.586Z",
-        "seat": "fisher",
-        "words": 121,
-        "overlap": 0.1,
-        "novelty": 0.79,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T11:15:02.918Z",
-        "seat": "genzie",
-        "words": 110,
-        "overlap": 0.04,
-        "novelty": 0.91,
-        "story": null,
-        "flags": []
-      },
-      {
-        "ts": "2026-10-25T12:00:57.726Z",
-        "seat": "spinoza",
-        "words": 201,
-        "overlap": 0.06,
-        "novelty": 0.86,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T13:31:06.816Z",
-        "seat": "kant",
-        "words": 137,
-        "overlap": 0.05,
-        "novelty": 0.85,
-        "story": 0.14,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T15:00:55.981Z",
-        "seat": "hegel",
-        "words": 150,
-        "overlap": 0.09,
-        "novelty": 0.83,
-        "story": 0.07,
-        "flags": [
-          "figure",
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T16:02:47.323Z",
-        "seat": "marx",
-        "words": 193,
-        "overlap": 0.1,
-        "novelty": 0.77,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T16:31:06.535Z",
-        "seat": "lenin",
-        "words": 18,
-        "overlap": 0.09,
-        "novelty": 0.82,
-        "story": 0,
-        "flags": [
-          "thin"
-        ]
-      },
-      {
-        "ts": "2026-10-25T18:00:56.594Z",
-        "seat": "bogdanov",
-        "words": 155,
-        "overlap": 0.1,
-        "novelty": 0.75,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T18:56:51.571Z",
-        "seat": "bloch",
-        "words": 138,
-        "overlap": 0.11,
-        "novelty": 0.72,
-        "story": 0.36,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T19:31:05.272Z",
-        "seat": "weil",
-        "words": 85,
-        "overlap": 0.1,
-        "novelty": 0.71,
-        "story": 0.07,
-        "flags": [
-          "figure"
-        ]
-      },
-      {
-        "ts": "2026-10-25T21:00:56.752Z",
-        "seat": "bookchin",
-        "words": 132,
-        "overlap": 0.08,
-        "novelty": 0.77,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-10-25T22:29:02.303Z",
-        "seat": "deleuze",
-        "words": 49,
-        "overlap": 0.08,
-        "novelty": 0.77,
-        "story": 0,
-        "flags": []
-      },
-      {
-        "ts": "2026-10-25T22:31:05.582Z",
-        "seat": "rose",
-        "words": 161,
-        "overlap": 0.11,
-        "novelty": 0.8,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      }
-    ]
-  },
-  {
     "date": "2026-10-26",
     "model": "qwen/qwen3.8-27b",
     "summary": {
@@ -13926,6 +13671,248 @@
         "overlap": 0.13,
         "novelty": 0.7,
         "story": 0,
+        "flags": [
+          "long"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "model": "qwen/qwen3.8-27b",
+    "summary": {
+      "turns": 20,
+      "meanWords": 143,
+      "meanOverlap": 0.09,
+      "meanNovelty": 0.77,
+      "meanStory": 0.09,
+      "guardRewrites": 0,
+      "flags": [
+        "long:rose",
+        "long:fisher",
+        "long:spinoza",
+        "long:kant",
+        "long:hegel",
+        "long:marx",
+        "long:bogdanov",
+        "long:bloch",
+        "figure:weil",
+        "long:weil",
+        "long:rose",
+        "long:spinoza",
+        "figure:kant",
+        "long:kant",
+        "long:hegel",
+        "long:marx"
+      ]
+    },
+    "turns": [
+      {
+        "ts": "2026-12-23T00:01:05.129Z",
+        "seat": "rose",
+        "words": 172,
+        "overlap": 0.07,
+        "novelty": 0.78,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T01:31:06.963Z",
+        "seat": "fisher",
+        "words": 159,
+        "overlap": 0.11,
+        "novelty": 0.74,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T02:09:05.232Z",
+        "seat": "genzie",
+        "words": 80,
+        "overlap": 0.03,
+        "novelty": 0.92,
+        "story": null,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T03:00:55.969Z",
+        "seat": "spinoza",
+        "words": 173,
+        "overlap": 0.1,
+        "novelty": 0.8,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T04:31:04.135Z",
+        "seat": "kant",
+        "words": 171,
+        "overlap": 0.07,
+        "novelty": 0.82,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T06:01:09.549Z",
+        "seat": "hegel",
+        "words": 187,
+        "overlap": 0.12,
+        "novelty": 0.72,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T07:31:07.713Z",
+        "seat": "marx",
+        "words": 166,
+        "overlap": 0.1,
+        "novelty": 0.78,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T09:00:57.949Z",
+        "seat": "lenin",
+        "words": 60,
+        "overlap": 0.08,
+        "novelty": 0.66,
+        "story": 0.07,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T10:31:07.380Z",
+        "seat": "bogdanov",
+        "words": 172,
+        "overlap": 0.1,
+        "novelty": 0.77,
+        "story": 0.21,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T11:21:45.861Z",
+        "seat": "bloch",
+        "words": 166,
+        "overlap": 0.13,
+        "novelty": 0.7,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T12:01:01.269Z",
+        "seat": "weil",
+        "words": 172,
+        "overlap": 0.08,
+        "novelty": 0.74,
+        "story": 0.07,
+        "flags": [
+          "figure",
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T13:31:13.685Z",
+        "seat": "bookchin",
+        "words": 106,
+        "overlap": 0.06,
+        "novelty": 0.8,
+        "story": 0,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T15:00:57.811Z",
+        "seat": "deleuze",
+        "words": 70,
+        "overlap": 0.05,
+        "novelty": 0.85,
+        "story": 0.07,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T16:31:12.700Z",
+        "seat": "rose",
+        "words": 141,
+        "overlap": 0.09,
+        "novelty": 0.72,
+        "story": 0.14,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T18:00:57.429Z",
+        "seat": "fisher",
+        "words": 115,
+        "overlap": 0.11,
+        "novelty": 0.7,
+        "story": 0.07,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T18:56:13.073Z",
+        "seat": "genzie",
+        "words": 84,
+        "overlap": 0.06,
+        "novelty": 0.89,
+        "story": null,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-23T19:31:07.837Z",
+        "seat": "spinoza",
+        "words": 154,
+        "overlap": 0.09,
+        "novelty": 0.84,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T21:01:01.281Z",
+        "seat": "kant",
+        "words": 164,
+        "overlap": 0.05,
+        "novelty": 0.83,
+        "story": 0.14,
+        "flags": [
+          "figure",
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-23T22:31:11.249Z",
+        "seat": "hegel",
+        "words": 180,
+        "overlap": 0.13,
+        "novelty": 0.7,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-24T00:00:56.419Z",
+        "seat": "marx",
+        "words": 175,
+        "overlap": 0.12,
+        "novelty": 0.68,
+        "story": 0.14,
         "flags": [
           "long"
         ]
