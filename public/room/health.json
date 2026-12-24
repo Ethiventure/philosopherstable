@@ -13681,8 +13681,8 @@
     "date": "2026-12-24",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 131,
+      "turns": 20,
+      "meanWords": 130,
       "meanOverlap": 0.1,
       "meanNovelty": 0.76,
       "meanStory": 0.04,
@@ -13892,6 +13892,15 @@
         "overlap": 0.09,
         "novelty": 0.79,
         "story": 0,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-24T21:00:56.022Z",
+        "seat": "weil",
+        "words": 101,
+        "overlap": 0.1,
+        "novelty": 0.79,
+        "story": 0.14,
         "flags": []
       }
     ]
