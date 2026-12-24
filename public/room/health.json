@@ -13681,11 +13681,11 @@
     "date": "2026-12-24",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 125,
+      "turns": 20,
+      "meanWords": 126,
       "meanOverlap": 0.09,
       "meanNovelty": 0.77,
-      "meanStory": 0.05,
+      "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
         "long:rose",
@@ -13696,7 +13696,8 @@
         "long:marx",
         "long:bogdanov",
         "long:rose",
-        "long:spinoza"
+        "long:spinoza",
+        "long:kant"
       ]
     },
     "turns": [
@@ -13883,6 +13884,17 @@
         "words": 172,
         "overlap": 0.08,
         "novelty": 0.78,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-24T13:31:05.798Z",
+        "seat": "kant",
+        "words": 135,
+        "overlap": 0.11,
+        "novelty": 0.77,
         "story": 0,
         "flags": [
           "long"
