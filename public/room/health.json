@@ -13667,7 +13667,7 @@
       "turns": 19,
       "meanWords": 122,
       "meanOverlap": 0.11,
-      "meanNovelty": 0.76,
+      "meanNovelty": 0.77,
       "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
@@ -13682,15 +13682,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-24T03:00:57.305Z",
-        "seat": "bloch",
-        "words": 103,
-        "overlap": 0.09,
-        "novelty": 0.81,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-24T04:31:04.867Z",
         "seat": "weil",
@@ -13867,6 +13858,15 @@
         "overlap": 0.09,
         "novelty": 0.81,
         "story": 0,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-25T03:01:05.195Z",
+        "seat": "genzie",
+        "words": 97,
+        "overlap": 0.05,
+        "novelty": 0.9,
+        "story": null,
         "flags": []
       }
     ]
