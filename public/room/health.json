@@ -13664,11 +13664,11 @@
     "date": "2026-12-25",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 134,
+      "turns": 20,
+      "meanWords": 133,
       "meanOverlap": 0.1,
       "meanNovelty": 0.78,
-      "meanStory": 0.11,
+      "meanStory": 0.1,
       "guardRewrites": 0,
       "flags": [
         "long:hegel",
@@ -13877,6 +13877,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-25T13:32:34.464Z",
+        "seat": "bookchin",
+        "words": 105,
+        "overlap": 0.08,
+        "novelty": 0.79,
+        "story": 0,
+        "flags": []
       }
     ]
   }
