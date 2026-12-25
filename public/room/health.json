@@ -13665,9 +13665,9 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 125,
+      "meanWords": 123,
       "meanOverlap": 0.11,
-      "meanNovelty": 0.77,
+      "meanNovelty": 0.78,
       "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
@@ -13683,15 +13683,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-24T04:31:04.867Z",
-        "seat": "weil",
-        "words": 111,
-        "overlap": 0.09,
-        "novelty": 0.68,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-24T06:00:59.793Z",
         "seat": "bookchin",
@@ -13880,6 +13871,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-25T05:45:48.478Z",
+        "seat": "kant",
+        "words": 79,
+        "overlap": 0.05,
+        "novelty": 0.87,
+        "story": 0,
+        "flags": []
       }
     ]
   }
