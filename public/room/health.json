@@ -13631,9 +13631,9 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 21,
-      "meanWords": 138,
+      "meanWords": 140,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.81,
+      "meanNovelty": 0.8,
       "meanStory": 0.06,
       "guardRewrites": 0,
       "flags": [
@@ -13658,15 +13658,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-25T15:01:03.350Z",
-        "seat": "deleuze",
-        "words": 37,
-        "overlap": 0.09,
-        "novelty": 0.83,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-25T16:31:05.717Z",
         "seat": "rose",
@@ -13879,6 +13870,15 @@
           "figure",
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-26T16:31:04.906Z",
+        "seat": "lenin",
+        "words": 78,
+        "overlap": 0.13,
+        "novelty": 0.63,
+        "story": 0,
+        "flags": []
       }
     ]
   }
