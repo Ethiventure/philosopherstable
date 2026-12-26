@@ -13656,15 +13656,6 @@
     },
     "turns": [
       {
-        "ts": "2026-12-25T05:45:48.478Z",
-        "seat": "kant",
-        "words": 79,
-        "overlap": 0.05,
-        "novelty": 0.87,
-        "story": 0,
-        "flags": []
-      },
-      {
         "ts": "2026-12-25T06:01:03.355Z",
         "seat": "hegel",
         "words": 181,
@@ -13872,6 +13863,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-26T06:00:56.045Z",
+        "seat": "deleuze",
+        "words": 77,
+        "overlap": 0.06,
+        "novelty": 0.83,
+        "story": 0,
+        "flags": []
       }
     ]
   }
