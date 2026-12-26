@@ -13631,9 +13631,9 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 21,
-      "meanWords": 140,
+      "meanWords": 139,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.8,
+      "meanNovelty": 0.79,
       "meanStory": 0.06,
       "guardRewrites": 0,
       "flags": [
@@ -13657,15 +13657,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-25T19:31:09.326Z",
-        "seat": "genzie",
-        "words": 94,
-        "overlap": 0.07,
-        "novelty": 0.96,
-        "story": null,
-        "flags": []
-      },
       {
         "ts": "2026-12-25T19:43:41.152Z",
         "seat": "spinoza",
@@ -13874,6 +13865,15 @@
         "words": 118,
         "overlap": 0.13,
         "novelty": 0.71,
+        "story": 0.07,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-26T19:31:10.859Z",
+        "seat": "weil",
+        "words": 77,
+        "overlap": 0.06,
+        "novelty": 0.77,
         "story": 0.07,
         "flags": []
       }
