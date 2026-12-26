@@ -13630,10 +13630,10 @@
     "date": "2026-12-26",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 127,
+      "turns": 21,
+      "meanWords": 128,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.79,
+      "meanNovelty": 0.78,
       "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
@@ -13649,7 +13649,8 @@
         "long:hegel",
         "figure:marx",
         "long:marx",
-        "long:bogdanov"
+        "long:bogdanov",
+        "long:rose"
       ]
     },
     "turns": [
@@ -13856,6 +13857,17 @@
         "novelty": 0.78,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2026-12-26T23:34:12.121Z",
+        "seat": "rose",
+        "words": 145,
+        "overlap": 0.1,
+        "novelty": 0.72,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
