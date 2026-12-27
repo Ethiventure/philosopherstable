@@ -13634,7 +13634,7 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 21,
-      "meanWords": 125,
+      "meanWords": 127,
       "meanOverlap": 0.09,
       "meanNovelty": 0.78,
       "meanStory": 0.05,
@@ -13656,15 +13656,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-26T00:00:59.452Z",
-        "seat": "lenin",
-        "words": 75,
-        "overlap": 0.09,
-        "novelty": 0.82,
-        "story": 0,
-        "flags": []
-      },
       {
         "ts": "2026-12-26T01:31:14.259Z",
         "seat": "bogdanov",
@@ -13867,6 +13858,15 @@
         "overlap": 0.11,
         "novelty": 0.73,
         "story": 0.07,
+        "flags": []
+      },
+      {
+        "ts": "2026-12-27T01:31:03.730Z",
+        "seat": "genzie",
+        "words": 111,
+        "overlap": 0.05,
+        "novelty": 0.84,
+        "story": null,
         "flags": []
       }
     ]
