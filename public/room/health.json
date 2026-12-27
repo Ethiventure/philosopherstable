@@ -13634,13 +13634,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 20,
-      "meanWords": 132,
+      "meanWords": 128,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.78,
+      "meanNovelty": 0.79,
       "meanStory": 0.04,
       "guardRewrites": 0,
       "flags": [
-        "long:bogdanov",
         "long:rose",
         "long:kant",
         "long:hegel",
@@ -13656,17 +13655,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-26T18:00:56.945Z",
-        "seat": "bogdanov",
-        "words": 175,
-        "overlap": 0.09,
-        "novelty": 0.81,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-26T18:46:15.460Z",
         "seat": "bloch",
@@ -13859,6 +13847,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-27T18:01:04.505Z",
+        "seat": "genzie",
+        "words": 101,
+        "overlap": 0.04,
+        "novelty": 0.93,
+        "story": null,
+        "flags": []
       }
     ]
   }
