@@ -13633,11 +13633,11 @@
     "date": "2026-12-27",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 128,
+      "turns": 21,
+      "meanWords": 130,
       "meanOverlap": 0.09,
-      "meanNovelty": 0.78,
-      "meanStory": 0.04,
+      "meanNovelty": 0.77,
+      "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
         "figure:marx",
@@ -13651,7 +13651,9 @@
         "long:bloch",
         "long:weil",
         "figure:deleuze",
-        "long:deleuze"
+        "long:deleuze",
+        "figure:rose",
+        "long:rose"
       ]
     },
     "turns": [
@@ -13852,6 +13854,18 @@
         "overlap": 0.09,
         "novelty": 0.76,
         "story": 0,
+        "flags": [
+          "figure",
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-27T15:00:55.810Z",
+        "seat": "rose",
+        "words": 170,
+        "overlap": 0.11,
+        "novelty": 0.72,
+        "story": 0.07,
         "flags": [
           "figure",
           "long"
