@@ -13641,15 +13641,13 @@
     "date": "2026-12-28",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 134,
+      "turns": 18,
+      "meanWords": 129,
       "meanOverlap": 0.09,
       "meanNovelty": 0.79,
-      "meanStory": 0.09,
+      "meanStory": 0.1,
       "guardRewrites": 0,
       "flags": [
-        "long:kant",
-        "long:hegel",
         "long:marx",
         "long:bogdanov",
         "long:bloch",
@@ -13666,28 +13664,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-27T19:31:11.003Z",
-        "seat": "kant",
-        "words": 137,
-        "overlap": 0.09,
-        "novelty": 0.83,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-27T21:00:55.491Z",
-        "seat": "hegel",
-        "words": 168,
-        "overlap": 0.08,
-        "novelty": 0.83,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-27T22:31:04.329Z",
         "seat": "marx",
@@ -13864,6 +13840,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-28T21:00:56.282Z",
+        "seat": "weil",
+        "words": 86,
+        "overlap": 0.05,
+        "novelty": 0.85,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
