@@ -13615,11 +13615,11 @@
     "date": "2026-12-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 17,
-      "meanWords": 124,
+      "turns": 18,
+      "meanWords": 121,
       "meanOverlap": 0.09,
       "meanNovelty": 0.79,
-      "meanStory": 0.08,
+      "meanStory": 0.09,
       "guardRewrites": 0,
       "flags": [
         "long:bookchin",
@@ -13808,6 +13808,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-29T01:45:51.744Z",
+        "seat": "fisher",
+        "words": 74,
+        "overlap": 0.15,
+        "novelty": 0.69,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
