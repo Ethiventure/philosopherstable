@@ -13615,11 +13615,11 @@
     "date": "2026-12-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 136,
+      "turns": 20,
+      "meanWords": 135,
       "meanOverlap": 0.09,
       "meanNovelty": 0.8,
-      "meanStory": 0.06,
+      "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
         "long:bloch",
@@ -13836,6 +13836,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-29T18:00:55.516Z",
+        "seat": "fisher",
+        "words": 105,
+        "overlap": 0.13,
+        "novelty": 0.71,
+        "story": 0.14,
+        "flags": []
       }
     ]
   }
