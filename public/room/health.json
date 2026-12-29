@@ -13615,8 +13615,8 @@
     "date": "2026-12-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 18,
-      "meanWords": 121,
+      "turns": 19,
+      "meanWords": 122,
       "meanOverlap": 0.09,
       "meanNovelty": 0.79,
       "meanStory": 0.09,
@@ -13632,7 +13632,8 @@
         "figure:marx",
         "long:marx",
         "long:bloch",
-        "long:rose"
+        "long:rose",
+        "long:genzie"
       ]
     },
     "turns": [
@@ -13817,6 +13818,17 @@
         "novelty": 0.69,
         "story": 0.14,
         "flags": []
+      },
+      {
+        "ts": "2026-12-29T03:00:58.960Z",
+        "seat": "genzie",
+        "words": 140,
+        "overlap": 0.05,
+        "novelty": 0.91,
+        "story": null,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
