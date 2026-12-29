@@ -13615,16 +13615,13 @@
     "date": "2026-12-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
-      "meanWords": 133,
+      "turns": 18,
+      "meanWords": 135,
       "meanOverlap": 0.09,
       "meanNovelty": 0.81,
-      "meanStory": 0.08,
+      "meanStory": 0.07,
       "guardRewrites": 0,
       "flags": [
-        "long:hegel",
-        "figure:marx",
-        "long:marx",
         "long:bloch",
         "long:rose",
         "long:genzie",
@@ -13636,42 +13633,11 @@
         "long:bloch",
         "figure:weil",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "long:deleuze"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-28T15:00:58.224Z",
-        "seat": "hegel",
-        "words": 175,
-        "overlap": 0.06,
-        "novelty": 0.82,
-        "story": 0.14,
-        "flags": [
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-28T16:19:37.716Z",
-        "seat": "marx",
-        "words": 173,
-        "overlap": 0.1,
-        "novelty": 0.75,
-        "story": 0.29,
-        "flags": [
-          "figure",
-          "long"
-        ]
-      },
-      {
-        "ts": "2026-12-28T16:31:04.407Z",
-        "seat": "lenin",
-        "words": 44,
-        "overlap": 0.04,
-        "novelty": 0.81,
-        "story": 0.07,
-        "flags": []
-      },
       {
         "ts": "2026-12-28T18:00:56.023Z",
         "seat": "bogdanov",
@@ -13844,6 +13810,17 @@
         "overlap": 0.09,
         "novelty": 0.77,
         "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-29T16:31:05.497Z",
+        "seat": "deleuze",
+        "words": 164,
+        "overlap": 0.07,
+        "novelty": 0.77,
+        "story": 0.14,
         "flags": [
           "long"
         ]
