@@ -13615,9 +13615,9 @@
     "date": "2026-12-29",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 130,
-      "meanOverlap": 0.08,
+      "turns": 20,
+      "meanWords": 132,
+      "meanOverlap": 0.09,
       "meanNovelty": 0.81,
       "meanStory": 0.09,
       "guardRewrites": 0,
@@ -13635,7 +13635,8 @@
         "long:kant",
         "long:hegel",
         "long:marx",
-        "long:bogdanov"
+        "long:bogdanov",
+        "long:bloch"
       ]
     },
     "turns": [
@@ -13831,6 +13832,17 @@
         "words": 154,
         "overlap": 0.06,
         "novelty": 0.8,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-29T12:00:57.635Z",
+        "seat": "bloch",
+        "words": 172,
+        "overlap": 0.12,
+        "novelty": 0.77,
         "story": 0,
         "flags": [
           "long"
