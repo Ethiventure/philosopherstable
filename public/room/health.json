@@ -13616,7 +13616,6 @@
       "meanStory": 0.12,
       "guardRewrites": 0,
       "flags": [
-        "long:hegel",
         "long:marx",
         "long:bogdanov",
         "long:bloch",
@@ -13632,21 +13631,11 @@
         "long:bogdanov",
         "long:bloch",
         "long:weil",
-        "long:bookchin"
+        "long:bookchin",
+        "long:rose"
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-29T07:31:10.548Z",
-        "seat": "hegel",
-        "words": 179,
-        "overlap": 0.07,
-        "novelty": 0.82,
-        "story": 0.07,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-29T09:01:06.674Z",
         "seat": "marx",
@@ -13857,6 +13846,17 @@
         "novelty": 0.72,
         "story": 0.23,
         "flags": []
+      },
+      {
+        "ts": "2026-12-30T09:01:04.267Z",
+        "seat": "rose",
+        "words": 164,
+        "overlap": 0.11,
+        "novelty": 0.85,
+        "story": 0.08,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
