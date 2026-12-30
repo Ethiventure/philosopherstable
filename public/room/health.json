@@ -13609,7 +13609,7 @@
     "date": "2026-12-30",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 20,
+      "turns": 21,
       "meanWords": 139,
       "meanOverlap": 0.09,
       "meanNovelty": 0.8,
@@ -13632,7 +13632,8 @@
         "long:marx",
         "long:bogdanov",
         "long:bloch",
-        "long:weil"
+        "long:weil",
+        "long:bookchin"
       ]
     },
     "turns": [
@@ -13845,6 +13846,17 @@
         "overlap": 0.06,
         "novelty": 0.86,
         "story": 0.15,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2026-12-30T06:01:04.923Z",
+        "seat": "bookchin",
+        "words": 137,
+        "overlap": 0.09,
+        "novelty": 0.84,
+        "story": 0.08,
         "flags": [
           "long"
         ]
