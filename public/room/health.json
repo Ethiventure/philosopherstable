@@ -13605,11 +13605,11 @@
     "date": "2026-12-31",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 130,
+      "turns": 20,
+      "meanWords": 127,
       "meanOverlap": 0.13,
       "meanNovelty": 0.76,
-      "meanStory": 0.02,
+      "meanStory": 0.03,
       "guardRewrites": 0,
       "flags": [
         "long:marx",
@@ -13821,6 +13821,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-31T16:31:05.272Z",
+        "seat": "deleuze",
+        "words": 67,
+        "overlap": 0.05,
+        "novelty": 0.82,
+        "story": 0.07,
+        "flags": []
       }
     ]
   }
