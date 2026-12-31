@@ -13606,13 +13606,12 @@
     "model": "qwen/qwen3.8-27b",
     "summary": {
       "turns": 19,
-      "meanWords": 131,
-      "meanOverlap": 0.12,
-      "meanNovelty": 0.77,
+      "meanWords": 126,
+      "meanOverlap": 0.11,
+      "meanNovelty": 0.79,
       "meanStory": 0.05,
       "guardRewrites": 0,
       "flags": [
-        "long:bloch",
         "long:weil",
         "long:bookchin",
         "long:rose",
@@ -13627,17 +13626,6 @@
       ]
     },
     "turns": [
-      {
-        "ts": "2026-12-30T20:42:29.533Z",
-        "seat": "bloch",
-        "words": 172,
-        "overlap": 0.35,
-        "novelty": 0.5,
-        "story": 0,
-        "flags": [
-          "long"
-        ]
-      },
       {
         "ts": "2026-12-30T21:00:56.922Z",
         "seat": "weil",
@@ -13821,6 +13809,15 @@
         "flags": [
           "long"
         ]
+      },
+      {
+        "ts": "2026-12-31T20:52:39.593Z",
+        "seat": "genzie",
+        "words": 79,
+        "overlap": 0.03,
+        "novelty": 0.96,
+        "story": null,
+        "flags": []
       }
     ]
   }
