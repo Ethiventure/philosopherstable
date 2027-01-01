@@ -13601,8 +13601,8 @@
     "date": "2027-01-01",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 130,
+      "turns": 20,
+      "meanWords": 131,
       "meanOverlap": 0.08,
       "meanNovelty": 0.82,
       "meanStory": 0.04,
@@ -13621,7 +13621,8 @@
         "long:bloch",
         "long:weil",
         "long:bookchin",
-        "long:rose"
+        "long:rose",
+        "long:fisher"
       ]
     },
     "turns": [
@@ -13818,6 +13819,17 @@
         "words": 164,
         "overlap": 0.09,
         "novelty": 0.78,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2027-01-01T12:00:55.462Z",
+        "seat": "fisher",
+        "words": 151,
+        "overlap": 0.09,
+        "novelty": 0.79,
         "story": 0,
         "flags": [
           "long"
