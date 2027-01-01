@@ -13601,8 +13601,8 @@
     "date": "2027-01-01",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
-      "meanWords": 131,
+      "turns": 20,
+      "meanWords": 133,
       "meanOverlap": 0.09,
       "meanNovelty": 0.81,
       "meanStory": 0.05,
@@ -13620,7 +13620,8 @@
         "long:spinoza",
         "long:kant",
         "long:hegel",
-        "long:marx"
+        "long:marx",
+        "long:bloch"
       ]
     },
     "turns": [
@@ -13819,6 +13820,17 @@
         "novelty": 0.79,
         "story": 0,
         "flags": []
+      },
+      {
+        "ts": "2027-01-01T04:31:07.163Z",
+        "seat": "bloch",
+        "words": 176,
+        "overlap": 0.1,
+        "novelty": 0.82,
+        "story": 0.07,
+        "flags": [
+          "long"
+        ]
       }
     ]
   }
