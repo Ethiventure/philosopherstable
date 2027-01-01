@@ -13601,7 +13601,7 @@
     "date": "2027-01-01",
     "model": "qwen/qwen3.8-27b",
     "summary": {
-      "turns": 19,
+      "turns": 20,
       "meanWords": 132,
       "meanOverlap": 0.08,
       "meanNovelty": 0.82,
@@ -13621,7 +13621,8 @@
         "long:bookchin",
         "long:rose",
         "long:fisher",
-        "long:spinoza"
+        "long:spinoza",
+        "long:kant"
       ]
     },
     "turns": [
@@ -13818,6 +13819,17 @@
         "words": 180,
         "overlap": 0.08,
         "novelty": 0.81,
+        "story": 0,
+        "flags": [
+          "long"
+        ]
+      },
+      {
+        "ts": "2027-01-01T15:00:58.866Z",
+        "seat": "kant",
+        "words": 145,
+        "overlap": 0.06,
+        "novelty": 0.85,
         "story": 0,
         "flags": [
           "long"
